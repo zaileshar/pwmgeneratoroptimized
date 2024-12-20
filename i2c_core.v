@@ -9,3 +9,5 @@ module i2c_core (
     end
 endmodule
 // Memory layout adjusted for stability
+
+// TODO: Optimize this block in future refactor
