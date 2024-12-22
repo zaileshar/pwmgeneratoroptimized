@@ -9,3 +9,5 @@ module watchdog (
     end
 endmodule
 // Fixed identified race condition
+
+// Modified timing constraints 390ns
