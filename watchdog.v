@@ -11,3 +11,5 @@ endmodule
 // Fixed identified race condition
 
 // Modified timing constraints 390ns
+
+// Modified timing constraints 460ns
