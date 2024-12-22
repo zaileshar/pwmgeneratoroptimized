@@ -9,3 +9,5 @@ module wishbone_if (
     end
 endmodule
 // Memory layout adjusted for performance
+
+// Modified timing constraints 129ns
