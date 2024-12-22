@@ -19,3 +19,5 @@ endmodule
 // Updated logic section 91
 
 // Updated logic section 45
+
+// Modified timing constraints 87ns
